@@ -21,7 +21,7 @@
          }
 
 ### Использование SDK
-Основной класс - BeaconSDKBaseActivity, необходимо наследовать Activity от него.
+Основной класс - BeaconSDKBaseActivity, необходимо наследовать Activity от него. Мониторинг биконов начнется автоматически.
 AppId задается следующим образом:
          
          BeaconsDatabaseService.setAppId(AppId, this);
